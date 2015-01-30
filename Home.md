@@ -1,3 +1,3 @@
 Welcome to the TaskApplication wiki!
 
-http://stillfinder.net/ru/blog/sozdavanie-prilozheniya-task-pod-ios-ispolzuya-yazyk-swift
+Детально про создание этого приложения можно прочитать [здесь](http://stillfinder.net/ru/blog/sozdavanie-prilozheniya-task-pod-ios-ispolzuya-yazyk-swift)
